@@ -1,0 +1,7 @@
+body,commutation_cycles,elapsed_solar_years,elapsed_day_adjustment,inner_planet,derived_sidereal_period_days,source_class,source,citation_location,period_uncertainty
+Mercury,145,46,+1d25m,true,87.9716,table_derived_mean_motion,Copernicus De revolutionibus (1543),Book V planetary commutation-period paragraph,not quantified in source
+Venus,5,8,-2d26m43s,true,224.6968,table_derived_mean_motion,Copernicus De revolutionibus (1543),Book V planetary commutation-period paragraph,not quantified in source
+Earth,1,1,0,false,365.25,known_solar_year,Copernicus De revolutionibus (1543),Book V solar-year convention,approximate model conversion
+Mars,37,79,+2d23m45s,false,686.9676,table_derived_mean_motion,Copernicus De revolutionibus (1543),Book V planetary commutation-period paragraph,not quantified in source
+Jupiter,65,71,-5d54m13s,false,4332.8131,table_derived_mean_motion,Copernicus De revolutionibus (1543),Book V planetary commutation-period paragraph,not quantified in source
+Saturn,57,59,+1d7m18s,false,10758.9158,table_derived_mean_motion,Copernicus De revolutionibus (1543),Book V planetary commutation-period paragraph,not quantified in source

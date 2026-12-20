@@ -1,0 +1,131 @@
+[validation] submit tasks=52 workers=32 max_nfev=300 starts=8 folds=5
+[start] mode=weighted_noE split=multistart_no_prior seed=93000 n_train=1131 n_test=0
+[start] mode=weighted_noE split=multistart_no_prior seed=93001 n_train=1131 n_test=0
+[start] mode=weighted_noE split=multistart_no_prior seed=93002 n_train=1131 n_test=0
+[start] mode=weighted_noE split=multistart_no_prior seed=93003 n_train=1131 n_test=0
+[start] mode=weighted_noE split=multistart_no_prior seed=93004 n_train=1131 n_test=0
+[start] mode=weighted_noE split=multistart_no_prior seed=93005 n_train=1131 n_test=0
+[start] mode=weighted_noE split=multistart_no_prior seed=93006 n_train=1131 n_test=0
+[start] mode=weighted_noE split=date_fold_1 seed=94000 n_train=1026 n_test=105
+[start] mode=weighted_noE split=multistart_no_prior seed=93007 n_train=1131 n_test=0
+[start] mode=weighted_noE split=date_fold_2 seed=94001 n_train=933 n_test=198
+[start] mode=weighted_noE split=date_fold_3 seed=94002 n_train=885 n_test=246
+[start] mode=weighted_noE split=date_fold_4 seed=94003 n_train=922 n_test=209
+[start] mode=weighted_noE split=date_fold_5 seed=94004 n_train=758 n_test=373
+[start] mode=weighted_all split=multistart_no_prior seed=93000 n_train=1196 n_test=0
+[start] mode=weighted_all split=multistart_no_prior seed=93001 n_train=1196 n_test=0
+[start] mode=weighted_all split=multistart_no_prior seed=93002 n_train=1196 n_test=0
+[start] mode=weighted_all split=multistart_no_prior seed=93003 n_train=1196 n_test=0
+[start] mode=weighted_all split=multistart_no_prior seed=93004 n_train=1196 n_test=0
+[start] mode=weighted_all split=multistart_no_prior seed=93005 n_train=1196 n_test=0
+[start] mode=weighted_all split=multistart_no_prior seed=93007 n_train=1196 n_test=0
+[start] mode=weighted_all split=date_fold_1 seed=94000 n_train=1080 n_test=116
+[start] mode=weighted_all split=multistart_no_prior seed=93006 n_train=1196 n_test=0
+[start] mode=weighted_all split=date_fold_2 seed=94001 n_train=991 n_test=205
+[start] mode=weighted_all split=date_fold_4 seed=94003 n_train=971 n_test=225
+[start] mode=weighted_all split=date_fold_3 seed=94002 n_train=947 n_test=249
+[start] mode=weighted_all split=date_fold_5 seed=94004 n_train=795 n_test=401
+[start] mode=equal_all split=multistart_no_prior seed=93000 n_train=1196 n_test=0
+[start] mode=equal_all split=multistart_no_prior seed=93001 n_train=1196 n_test=0
+[start] mode=equal_all split=multistart_no_prior seed=93002 n_train=1196 n_test=0
+[start] mode=equal_all split=multistart_no_prior seed=93004 n_train=1196 n_test=0
+[start] mode=equal_all split=multistart_no_prior seed=93003 n_train=1196 n_test=0
+[start] mode=equal_all split=multistart_no_prior seed=93005 n_train=1196 n_test=0
+[validation 1/52] mode=weighted_noE split=date_fold_3 seed=94002 success=True nfev=86 cost=3065 pe=364.817 pm=651.411
+[start] mode=equal_all split=multistart_no_prior seed=93006 n_train=1196 n_test=0
+[validation 2/52] mode=weighted_all split=multistart_no_prior seed=93006 success=True nfev=61 cost=1.291e+04 pe=407.593 pm=849.568
+[start] mode=equal_all split=multistart_no_prior seed=93007 n_train=1196 n_test=0
+[validation 3/52] mode=weighted_noE split=multistart_no_prior seed=93001 success=True nfev=116 cost=1.068e+04 pe=302.209 pm=584.179
+[start] mode=equal_all split=date_fold_1 seed=94000 n_train=1080 n_test=116
+[validation 4/52] mode=weighted_noE split=multistart_no_prior seed=93005 success=True nfev=131 cost=1.431e+04 pe=328.295 pm=606.476
+[start] mode=equal_all split=date_fold_2 seed=94001 n_train=991 n_test=205
+[validation 5/52] mode=weighted_noE split=multistart_no_prior seed=93006 success=True nfev=126 cost=1.184e+04 pe=410.773 pm=857.232
+[start] mode=equal_all split=date_fold_3 seed=94002 n_train=947 n_test=249
+[start] mode=equal_all split=date_fold_4 seed=94003 n_train=971 n_test=225
+[validation 6/52] mode=equal_all split=multistart_no_prior seed=93004 success=True nfev=135 cost=1.734e+04 pe=617.471 pm=783.890
+[validation 7/52] mode=weighted_noE split=date_fold_2 seed=94001 success=True nfev=215 cost=6475 pe=408.621 pm=568.994
+[start] mode=equal_all split=date_fold_5 seed=94004 n_train=795 n_test=401
+[validation 8/52] mode=equal_all split=multistart_no_prior seed=93006 success=True nfev=102 cost=2.849e+04 pe=408.275 pm=849.078
+[start] mode=E_half_weight split=multistart_no_prior seed=93000 n_train=1196 n_test=0
+[validation 9/52] mode=weighted_all split=multistart_no_prior seed=93002 success=True nfev=147 cost=1.102e+04 pe=303.797 pm=642.699
+[start] mode=E_half_weight split=multistart_no_prior seed=93001 n_train=1196 n_test=0
+[start] mode=E_half_weight split=multistart_no_prior seed=93002 n_train=1196 n_test=0
+[validation 10/52] mode=weighted_noE split=multistart_no_prior seed=93002 success=True nfev=178 cost=8902 pe=302.517 pm=649.046
+[validation 11/52] mode=weighted_noE split=date_fold_4 seed=94003 success=True nfev=214 cost=2175 pe=730.533 pm=448.619
+[start] mode=E_half_weight split=multistart_no_prior seed=93003 n_train=1196 n_test=0
+[validation 12/52] mode=weighted_noE split=multistart_no_prior seed=93000 success=True nfev=191 cost=9512 pe=456.315 pm=512.383
+[start] mode=E_half_weight split=multistart_no_prior seed=93004 n_train=1196 n_test=0
+[validation 13/52] mode=weighted_noE split=date_fold_5 seed=94004 success=False nfev=300 cost=749 pe=365.231 pm=737.674
+[start] mode=E_half_weight split=multistart_no_prior seed=93005 n_train=1196 n_test=0
+[start] mode=E_half_weight split=multistart_no_prior seed=93006 n_train=1196 n_test=0
+[validation 14/52] mode=weighted_all split=date_fold_4 seed=94003 success=True nfev=224 cost=5444 pe=671.744 pm=550.560
+[validation 15/52] mode=weighted_all split=multistart_no_prior seed=93001 success=True nfev=220 cost=1.365e+04 pe=324.593 pm=584.071
+[start] mode=E_half_weight split=multistart_no_prior seed=93007 n_train=1196 n_test=0
+[validation 16/52] mode=weighted_all split=date_fold_2 seed=94001 success=False nfev=300 cost=4393 pe=402.786 pm=570.335
+[start] mode=E_half_weight split=date_fold_1 seed=94000 n_train=1080 n_test=116
+[validation 17/52] mode=weighted_all split=date_fold_5 seed=94004 success=False nfev=300 cost=753.1 pe=365.243 pm=737.456
+[start] mode=E_half_weight split=date_fold_2 seed=94001 n_train=991 n_test=205
+[validation 18/52] mode=E_half_weight split=multistart_no_prior seed=93001 success=True nfev=98 cost=1.131e+04 pe=302.344 pm=586.123
+[start] mode=E_half_weight split=date_fold_3 seed=94002 n_train=947 n_test=249
+[start] mode=E_half_weight split=date_fold_4 seed=94003 n_train=971 n_test=225
+[validation 19/52] mode=weighted_all split=date_fold_3 seed=94002 success=True nfev=276 cost=2887 pe=365.149 pm=648.702
+[validation 20/52] mode=weighted_noE split=date_fold_1 seed=94000 success=False nfev=300 cost=9163 pe=532.620 pm=507.328
+[start] mode=E_half_weight split=date_fold_5 seed=94004 n_train=795 n_test=401
+[validation 21/52] mode=weighted_noE split=multistart_no_prior seed=93004 success=True nfev=274 cost=6567 pe=609.203 pm=890.610
+[validation 22/52] mode=equal_all split=multistart_no_prior seed=93000 success=True nfev=253 cost=1.631e+04 pe=487.020 pm=527.924
+[validation 23/52] mode=weighted_noE split=multistart_no_prior seed=93007 success=False nfev=300 cost=9423 pe=301.340 pm=1006.643
+[validation 24/52] mode=weighted_noE split=multistart_no_prior seed=93003 success=False nfev=300 cost=7097 pe=611.034 pm=511.727
+[validation 25/52] mode=E_half_weight split=multistart_no_prior seed=93006 success=True nfev=99 cost=1.322e+04 pe=412.548 pm=852.453
+[validation 26/52] mode=equal_all split=multistart_no_prior seed=93001 success=False nfev=300 cost=6447 pe=365.243 pm=589.306
+[validation 27/52] mode=E_half_weight split=multistart_no_prior seed=93002 success=True nfev=131 cost=1.029e+04 pe=303.949 pm=650.306
+[validation 28/52] mode=weighted_all split=date_fold_1 seed=94000 success=False nfev=300 cost=9077 pe=528.484 pm=508.321
+[validation 29/52] mode=weighted_all split=multistart_no_prior seed=93007 success=False nfev=300 cost=1.301e+04 pe=319.684 pm=860.674
+[validation 30/52] mode=weighted_all split=multistart_no_prior seed=93000 success=False nfev=300 cost=8247 pe=490.547 pm=520.240
+[validation 31/52] mode=weighted_all split=multistart_no_prior seed=93005 success=False nfev=300 cost=1.228e+04 pe=326.484 pm=596.525
+[validation 32/52] mode=equal_all split=multistart_no_prior seed=93003 success=False nfev=300 cost=5132 pe=730.474 pm=450.987
+[validation 33/52] mode=equal_all split=date_fold_3 seed=94002 success=True nfev=221 cost=4302 pe=365.273 pm=647.745
+[validation 34/52] mode=equal_all split=date_fold_2 seed=94001 success=False nfev=300 cost=1.572e+04 pe=410.266 pm=569.122
+[validation 35/52] mode=equal_all split=multistart_no_prior seed=93005 success=False nfev=300 cost=3.179e+04 pe=316.602 pm=701.856
+[validation 36/52] mode=equal_all split=multistart_no_prior seed=93002 success=False nfev=300 cost=2.215e+04 pe=298.305 pm=665.482
+[validation 37/52] mode=weighted_all split=multistart_no_prior seed=93003 success=False nfev=300 cost=5371 pe=718.045 pm=503.943
+[validation 38/52] mode=weighted_all split=multistart_no_prior seed=93004 success=False nfev=300 cost=1.174e+04 pe=598.991 pm=878.964
+[validation 39/52] mode=equal_all split=multistart_no_prior seed=93007 success=False nfev=300 cost=2.361e+04 pe=296.601 pm=993.592
+[validation 40/52] mode=equal_all split=date_fold_5 seed=94004 success=False nfev=300 cost=1804 pe=365.255 pm=736.502
+[validation 41/52] mode=equal_all split=date_fold_4 seed=94003 success=False nfev=300 cost=2.629e+04 pe=867.401 pm=446.606
+[validation 42/52] mode=equal_all split=date_fold_1 seed=94000 success=False nfev=300 cost=6563 pe=730.484 pm=412.827
+[validation 43/52] mode=E_half_weight split=date_fold_2 seed=94001 success=False nfev=300 cost=7193 pe=410.252 pm=569.191
+[validation 44/52] mode=E_half_weight split=date_fold_5 seed=94004 success=True nfev=265 cost=1327 pe=365.240 pm=738.045
+[validation 45/52] mode=E_half_weight split=date_fold_1 seed=94000 success=False nfev=300 cost=7648 pe=577.649 pm=439.108
+[validation 46/52] mode=E_half_weight split=multistart_no_prior seed=93000 success=False nfev=300 cost=1.013e+04 pe=457.576 pm=511.711
+[validation 47/52] mode=E_half_weight split=date_fold_4 seed=94003 success=False nfev=300 cost=6364 pe=618.837 pm=577.951
+[validation 48/52] mode=E_half_weight split=multistart_no_prior seed=93007 success=False nfev=300 cost=1.138e+04 pe=319.164 pm=863.721
+[validation 49/52] mode=E_half_weight split=multistart_no_prior seed=93004 success=False nfev=300 cost=6801 pe=608.954 pm=875.204
+[validation 50/52] mode=E_half_weight split=multistart_no_prior seed=93005 success=False nfev=300 cost=1.239e+04 pe=325.647 pm=600.117
+[validation 51/52] mode=E_half_weight split=multistart_no_prior seed=93003 success=False nfev=300 cost=1.074e+04 pe=678.427 pm=515.210
+[validation 52/52] mode=E_half_weight split=date_fold_3 seed=94002 success=False nfev=300 cost=1967 pe=365.497 pm=650.948
+{"modes": 4, "starts_per_mode": 8, "folds": 5, "tasks": 52, "max_nfev": 300, "workers": 32, "seed_policy": "93000+start; 94000+fold", "splits": "contiguous date blocks, all same-date observations held together", "period_prior": "disabled for all validation fits"}
+          mode                split  n  success  mars_period_median  mars_period_min  mars_period_max   cost_median  mars_ra_test_rms_median  mars_dec_test_rms_median  star_test_rms_median
+ E_half_weight          date_fold_1  1      0.0          439.107823       439.107823       439.107823   7647.552370                34.427619                 27.163271             14.088841
+ E_half_weight          date_fold_2  1      0.0          569.190671       569.190671       569.190671   7193.206452               145.700091                 20.517700            142.516261
+ E_half_weight          date_fold_3  1      0.0          650.948260       650.948260       650.948260   1967.386302                19.819721                 12.817023                   NaN
+ E_half_weight          date_fold_4  1      0.0          577.950605       577.950605       577.950605   6364.189655               145.373406                  8.257273             21.592073
+ E_half_weight          date_fold_5  1      1.0          738.044839       738.044839       738.044839   1326.999493                83.982053                 18.310714             35.184204
+ E_half_weight  multistart_no_prior  8      3.0          625.211701       511.711357       875.204137  11021.911571                      NaN                       NaN                   NaN
+     equal_all          date_fold_1  1      0.0          412.827208       412.827208       412.827208   6563.390287                40.115404                 19.248376             36.577545
+     equal_all          date_fold_2  1      0.0          569.121962       569.121962       569.121962  15719.293133               155.710040                 22.788207            133.374614
+     equal_all          date_fold_3  1      1.0          647.744930       647.744930       647.744930   4301.641754                32.521040                 20.986844                   NaN
+     equal_all          date_fold_4  1      0.0          446.605830       446.605830       446.605830  26285.483372                89.568899                 26.906834             63.167378
+     equal_all          date_fold_5  1      0.0          736.501650       736.501650       736.501650   1804.283494                81.688035                 20.041396             88.946505
+     equal_all  multistart_no_prior  8      3.0          683.668590       450.987337       993.592242  19744.706704                      NaN                       NaN                   NaN
+  weighted_all          date_fold_1  1      0.0          508.321114       508.321114       508.321114   9076.878376               132.175955                 15.449661            120.635816
+  weighted_all          date_fold_2  1      0.0          570.335320       570.335320       570.335320   4393.107229               148.692588                 23.077052            135.339153
+  weighted_all          date_fold_3  1      1.0          648.702115       648.702115       648.702115   2887.081991                26.117611                 18.631215                   NaN
+  weighted_all          date_fold_4  1      1.0          550.560378       550.560378       550.560378   5444.295537               149.572925                 28.652382             66.804751
+  weighted_all          date_fold_5  1      0.0          737.455675       737.455675       737.455675    753.110708                83.466192                 22.241064             87.837671
+  weighted_all  multistart_no_prior  8      3.0          619.611962       503.942844       878.964372  12011.131001                      NaN                       NaN                   NaN
+  weighted_noE          date_fold_1  1      0.0          507.327509       507.327509       507.327509   9163.259803               128.070525                 11.538206            123.864651
+  weighted_noE          date_fold_2  1      1.0          568.994432       568.994432       568.994432   6474.546747               131.453149                 19.078342            133.631243
+  weighted_noE          date_fold_3  1      1.0          651.410582       651.410582       651.410582   3064.899759                16.417364                 12.654090                   NaN
+  weighted_noE          date_fold_4  1      1.0          448.619298       448.619298       448.619298   2175.221999                80.707327                 21.879523             94.856871
+  weighted_noE          date_fold_5  1      0.0          737.674151       737.674151       737.674151    749.027998                77.180945                 23.675477             79.003854
+  weighted_noE  multistart_no_prior  8      6.0          627.760965       511.727455      1006.643465   9467.401150                      NaN                       NaN                   NaN

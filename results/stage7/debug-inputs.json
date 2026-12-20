@@ -1,0 +1,14 @@
+{
+  "stage7/config.json": "8cf97df4af03831250854ade5d7958078cdee990f260888c3144c37b9bda8e55",
+  "stage7/trials.py": "2f840757f356079b44868df17bd1c2fd529d46b78203d648e20277519dc2ded9",
+  "stage7/compact.py": "0d47896869f54b763fd5353e7e84b6f7008cd5c92e2f93b5a73a240e74e8ab67",
+  "stage5/reconstruct.py": "b30a936fe2e3697f5d8e936b0d5cbcafe26d8ee823b5a406a11d319ceb04ed87",
+  "stage34/evaluate.py": "d8721c3adf06405387de4cea34ae5c6be5100134d1c1497ae155fbfd1569392d",
+  "results/stage6/comparison_dates.csv": "044b3b0e7b434e2ba18d2f8463b41338222bd45fa9865ccba133a0bcef131da3",
+  "data/D4_v2/mars_records.csv": "d1b8c0594d974be8c92c08a2b1afd3c7ad1c8d32cf5da6c33b927b444fbd3ac5",
+  "data/D4_v2/weather.csv": "6d8b988b8e33868826806511c44b90b17daf11db948e0bdbac48635bf9c6e334",
+  "data/synthetic/D1_Earth.csv": "f6a5c9fcd63130a6d481a3eb5ced9c87e4e9fb6528020a90812ffd92fcce8466",
+  "data/synthetic/D1_Mars.csv": "2fb6c15ed097370f6e794b5c3cdca5c20cbc6b8e444f6b502efc0d01d5e4db86",
+  "data/synthetic/D2_Mars.csv": "7e16163dc4f580ec73d965cb4da19956b59760e5825c85c4782e8a503a248427",
+  "data/synthetic/D2_Sun.csv": "e2af87cd70d12851d0e7c72cb8bafd233e077b7522312af739ce6855b8d9bdd4"
+}

@@ -1,0 +1,11 @@
+{
+  "modes": 4,
+  "starts_per_mode": 1,
+  "folds": 2,
+  "tasks": 12,
+  "max_nfev": 2,
+  "workers": 2,
+  "seed_policy": "93000+start; 94000+fold",
+  "splits": "GroupKFold by date_label",
+  "period_prior": "disabled for all validation fits"
+}

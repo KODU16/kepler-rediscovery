@@ -1,0 +1,53 @@
+﻿cost,earth_period_days,mars_dec_rms_deg,mars_period_days,mars_ra_rms_deg,message,mode,n_test,n_train,nfev,seed,split,star_sep_rms_deg,success,sun_lon_rms_deg,use_period_prior
+9511.849549625802,456.31541741956823,,512.3826769882099,,`ftol` termination condition is satisfied.,weighted_noE,0,1131,191,93000,multistart_no_prior,,True,,False
+10676.357513741305,302.2085882620447,,584.1791011934414,,`xtol` termination condition is satisfied.,weighted_noE,0,1131,116,93001,multistart_no_prior,,True,,False
+8902.339709530195,302.5169853176469,,649.0460559223922,,`ftol` termination condition is satisfied.,weighted_noE,0,1131,178,93002,multistart_no_prior,,True,,False
+7096.738226867801,611.0344289100283,,511.7274554043802,,The maximum number of function evaluations is exceeded.,weighted_noE,0,1131,300,93003,multistart_no_prior,,False,,False
+6566.64513803216,609.2029180267447,,890.6102649094719,,`ftol` termination condition is satisfied.,weighted_noE,0,1131,274,93004,multistart_no_prior,,True,,False
+14305.230855489177,328.2946727052493,,606.4758732137522,,`xtol` termination condition is satisfied.,weighted_noE,0,1131,131,93005,multistart_no_prior,,True,,False
+11839.065300337199,410.7731470724021,,857.2319263706287,,`xtol` termination condition is satisfied.,weighted_noE,0,1131,126,93006,multistart_no_prior,,True,,False
+9422.952749560722,301.3398169879947,,1006.6434652240629,,The maximum number of function evaluations is exceeded.,weighted_noE,0,1131,300,93007,multistart_no_prior,,False,,False
+9163.259802896877,532.6201746238204,11.53820566419269,507.3275091731999,128.07052471486165,The maximum number of function evaluations is exceeded.,weighted_noE,105,1026,300,94000,date_fold_1,123.86465138586085,False,126.85858025560874,False
+6474.546747400328,408.62062497213475,19.078342142733682,568.994432350239,131.45314936507438,`xtol` termination condition is satisfied.,weighted_noE,198,933,215,94001,date_fold_2,133.6312433213197,True,71.79019159652164,False
+3064.899758997706,364.81739686630425,12.654089598499793,651.4105824961927,16.417364471526124,`xtol` termination condition is satisfied.,weighted_noE,246,885,86,94002,date_fold_3,,True,1.4609660023831061,False
+2175.221999425752,730.5325257519071,21.87952304498622,448.61929750636534,80.70732686454576,`ftol` termination condition is satisfied.,weighted_noE,209,922,214,94003,date_fold_4,94.85687123928912,True,,False
+749.0279984683667,365.23127343293635,23.675476790887863,737.6741508940382,77.1809450079063,The maximum number of function evaluations is exceeded.,weighted_noE,373,758,300,94004,date_fold_5,79.00385423772892,False,,False
+8246.719479697074,490.5469941565314,,520.240110285526,,The maximum number of function evaluations is exceeded.,weighted_all,0,1196,300,93000,multistart_no_prior,,False,,False
+13647.009282111601,324.5934925498403,,584.0705573055305,,`xtol` termination condition is satisfied.,weighted_all,0,1196,220,93001,multistart_no_prior,,True,,False
+11021.075926181578,303.79734098006566,,642.6988521680445,,`xtol` termination condition is satisfied.,weighted_all,0,1196,147,93002,multistart_no_prior,,True,,False
+5370.789388499945,718.0454621212161,,503.94284350841326,,The maximum number of function evaluations is exceeded.,weighted_all,0,1196,300,93003,multistart_no_prior,,False,,False
+11741.199137441494,598.9914814925443,,878.9643720443357,,The maximum number of function evaluations is exceeded.,weighted_all,0,1196,300,93004,multistart_no_prior,,False,,False
+12281.062865436972,326.4844384877322,,596.525071127887,,The maximum number of function evaluations is exceeded.,weighted_all,0,1196,300,93005,multistart_no_prior,,False,,False
+12913.24470526238,407.59326618594196,,849.5683457902505,,`xtol` termination condition is satisfied.,weighted_all,0,1196,61,93006,multistart_no_prior,,True,,False
+13005.258531489857,319.68379825901997,,860.6743431757022,,The maximum number of function evaluations is exceeded.,weighted_all,0,1196,300,93007,multistart_no_prior,,False,,False
+9076.878376125436,528.4842708434861,15.449660642276411,508.32111441605895,132.17595538341666,The maximum number of function evaluations is exceeded.,weighted_all,116,1080,300,94000,date_fold_1,120.63581602275652,False,108.92503243984127,False
+4393.107229037308,402.7864271953575,23.07705245408048,570.3353195225516,148.6925877965076,The maximum number of function evaluations is exceeded.,weighted_all,205,991,300,94001,date_fold_2,135.33915313345085,False,110.53118234209967,False
+2887.0819912399393,365.1486141514035,18.63121526415548,648.7021148387832,26.1176110871302,`xtol` termination condition is satisfied.,weighted_all,249,947,276,94002,date_fold_3,,True,46.432354164046934,False
+5444.295536513717,671.7437740848465,28.652382499273582,550.5603782258693,149.57292491242796,`xtol` termination condition is satisfied.,weighted_all,225,971,224,94003,date_fold_4,66.80475062490834,True,,False
+753.1107077523179,365.24347591802973,22.241063548106073,737.4556751619318,83.4661923150784,The maximum number of function evaluations is exceeded.,weighted_all,401,795,300,94004,date_fold_5,87.83767057485709,False,,False
+16314.10863015307,487.02019291115755,,527.923982400076,,`ftol` termination condition is satisfied.,equal_all,0,1196,253,93000,multistart_no_prior,,True,,False
+6447.1139914276055,365.24257228817584,,589.3059759874836,,The maximum number of function evaluations is exceeded.,equal_all,0,1196,300,93001,multistart_no_prior,,False,,False
+22146.32144753087,298.3051621813878,,665.4816767560824,,The maximum number of function evaluations is exceeded.,equal_all,0,1196,300,93002,multistart_no_prior,,False,,False
+5131.759333116694,730.4735399740638,,450.9873367476811,,The maximum number of function evaluations is exceeded.,equal_all,0,1196,300,93003,multistart_no_prior,,False,,False
+17343.091960120695,617.4710184478079,,783.8896951352374,,`xtol` termination condition is satisfied.,equal_all,0,1196,135,93004,multistart_no_prior,,True,,False
+31789.201349270454,316.60187710123745,,701.8555031683516,,The maximum number of function evaluations is exceeded.,equal_all,0,1196,300,93005,multistart_no_prior,,False,,False
+28488.795502880865,408.27473822664456,,849.0781815545462,,`xtol` termination condition is satisfied.,equal_all,0,1196,102,93006,multistart_no_prior,,True,,False
+23613.449567946875,296.6005370844573,,993.5922422207846,,The maximum number of function evaluations is exceeded.,equal_all,0,1196,300,93007,multistart_no_prior,,False,,False
+6563.390286515607,730.4842024494865,19.24837571385776,412.82720784615174,40.11540365446965,The maximum number of function evaluations is exceeded.,equal_all,116,1080,300,94000,date_fold_1,36.577544996240604,False,0.48923227167925276,False
+15719.293133200885,410.26569962423685,22.788207414209158,569.1219620997902,155.7100404040171,The maximum number of function evaluations is exceeded.,equal_all,205,991,300,94001,date_fold_2,133.3746144460982,False,75.77051716060996,False
+4301.641753761644,365.2725443827128,20.98684419816338,647.7449296794936,32.52103996262056,`xtol` termination condition is satisfied.,equal_all,249,947,221,94002,date_fold_3,,True,27.12140827798162,False
+26285.48337201649,867.4011411670168,26.90683369385919,446.60583012207763,89.5688992850795,The maximum number of function evaluations is exceeded.,equal_all,225,971,300,94003,date_fold_4,63.16737793429104,False,,False
+1804.2834941506735,365.2553400114287,20.041395641149713,736.5016501732005,81.68803530508302,The maximum number of function evaluations is exceeded.,equal_all,401,795,300,94004,date_fold_5,88.94650538852405,False,,False
+10130.876903647462,457.57590204607396,,511.7113574128175,,The maximum number of function evaluations is exceeded.,E_half_weight,0,1196,300,93000,multistart_no_prior,,False,,False
+11305.267543057376,302.3441108254979,,586.122638356683,,`xtol` termination condition is satisfied.,E_half_weight,0,1196,98,93001,multistart_no_prior,,True,,False
+10292.052289623321,303.9493692104302,,650.306442043717,,`xtol` termination condition is satisfied.,E_half_weight,0,1196,131,93002,multistart_no_prior,,True,,False
+10738.555598621977,678.4269324246374,,515.209506500764,,The maximum number of function evaluations is exceeded.,E_half_weight,0,1196,300,93003,multistart_no_prior,,False,,False
+6801.221593690488,608.9544190210777,,875.20413700212,,The maximum number of function evaluations is exceeded.,E_half_weight,0,1196,300,93004,multistart_no_prior,,False,,False
+12388.308699964866,325.64670694653233,,600.1169606734351,,The maximum number of function evaluations is exceeded.,E_half_weight,0,1196,300,93005,multistart_no_prior,,False,,False
+13215.729339768006,412.54758840029695,,852.4533259990988,,`xtol` termination condition is satisfied.,E_half_weight,0,1196,99,93006,multistart_no_prior,,True,,False
+11380.572969460512,319.1635457692543,,863.7206005153097,,The maximum number of function evaluations is exceeded.,E_half_weight,0,1196,300,93007,multistart_no_prior,,False,,False
+7647.552370148649,577.6489407244397,27.16327113115013,439.10782250167966,34.42761890256565,The maximum number of function evaluations is exceeded.,E_half_weight,116,1080,300,94000,date_fold_1,14.088841254371248,False,92.17031586376912,False
+7193.206452059709,410.25166448514943,20.51770006070447,569.1906708189055,145.7000914401189,The maximum number of function evaluations is exceeded.,E_half_weight,205,991,300,94001,date_fold_2,142.51626075373767,False,66.16044941977016,False
+1967.3863023425904,365.4973160389552,12.81702272868686,650.9482595883579,19.819720880344413,The maximum number of function evaluations is exceeded.,E_half_weight,249,947,300,94002,date_fold_3,,False,3.656719147496708,False
+6364.189655493041,618.8370994291105,8.257272865217002,577.9506047560317,145.37340587025238,The maximum number of function evaluations is exceeded.,E_half_weight,225,971,300,94003,date_fold_4,21.592073234670732,False,,False
+1326.9994926753382,365.23983018148056,18.310713664727224,738.0448389163744,83.98205289118069,`xtol` termination condition is satisfied.,E_half_weight,401,795,265,94004,date_fold_5,35.18420417403512,True,,False

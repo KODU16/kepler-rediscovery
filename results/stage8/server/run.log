@@ -1,0 +1,5 @@
+[2026-12-20T02:35:25Z] baseline (MASKED_MAX_NFEV=150, jac_workers=8/mode=32 tasks) start
+[2026-12-20T02:36:07Z] baseline finished rc=0
+[2026-12-20T02:36:07Z] full (MASKED_MAX_NFEV=800) start
+[2026-12-20T02:37:23Z] full finished rc=0
+[2026-12-20T02:37:23Z] ALL DONE

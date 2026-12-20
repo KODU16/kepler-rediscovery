@@ -1,0 +1,7 @@
+{
+ "seeds":[1601,1609,1619],
+ "degree":3, "max_terms":4, "batch":512,
+ "sample":512, "cut":6600, "penalty":1e-6,
+ "steps":[1,2,3], "threshold":0.0001,
+ "tasks":["scale","permuted","shape","distorted","pair","shuffled","delta","rate"]
+}

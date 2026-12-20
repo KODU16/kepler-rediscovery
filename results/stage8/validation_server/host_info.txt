@@ -1,0 +1,10 @@
+=== host info 2026-12-20T02:48:07Z ===
+CPU(s):                112
+Thread(s) per core:    2
+Core(s) per socket:    28
+Socket(s):             2
+Model name:            Intel(R) Xeon(R) Gold 6330 CPU @ 2.00GHz
+nproc=1
+              total        used        free      shared  buff/cache   available
+Mem:           1.0T         35G        654G         12G        317G        956G
+Swap:           31G          0B         31G

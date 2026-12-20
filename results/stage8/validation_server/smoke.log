@@ -1,0 +1,39 @@
+[validation] submit tasks=12 workers=4 max_nfev=2 starts=1 folds=2
+[start] mode=weighted_noE split=multistart_no_prior seed=93000 n_train=1131 n_test=0
+[start] mode=weighted_noE split=date_fold_2 seed=94001 n_train=410 n_test=721
+[start] mode=weighted_all split=multistart_no_prior seed=93000 n_train=1196 n_test=0
+[start] mode=weighted_noE split=date_fold_1 seed=94000 n_train=721 n_test=410
+[start] mode=weighted_all split=date_fold_1 seed=94000 n_train=768 n_test=428
+[validation 1/12] mode=weighted_noE split=date_fold_2 seed=94001 success=False nfev=2 cost=1.653e+04 pe=667.055 pm=514.832
+[validation 2/12] mode=weighted_noE split=date_fold_1 seed=94000 success=False nfev=2 cost=1.017e+04 pe=663.915 pm=432.609
+[start] mode=weighted_all split=date_fold_2 seed=94001 n_train=428 n_test=768
+[start] mode=equal_all split=multistart_no_prior seed=93000 n_train=1196 n_test=0
+[validation 3/12] mode=weighted_all split=date_fold_1 seed=94000 success=False nfev=2 cost=7864 pe=599.827 pm=409.378
+[validation 4/12] mode=weighted_all split=multistart_no_prior seed=93000 success=False nfev=2 cost=2.826e+04 pe=467.473 pm=518.728
+[start] mode=equal_all split=date_fold_1 seed=94000 n_train=768 n_test=428
+[validation 5/12] mode=weighted_all split=date_fold_2 seed=94001 success=False nfev=2 cost=1.864e+04 pe=667.730 pm=514.480
+[start] mode=equal_all split=date_fold_2 seed=94001 n_train=428 n_test=768
+[start] mode=E_half_weight split=multistart_no_prior seed=93000 n_train=1196 n_test=0
+[validation 6/12] mode=weighted_noE split=multistart_no_prior seed=93000 success=False nfev=2 cost=2.458e+04 pe=464.311 pm=520.455
+[validation 7/12] mode=equal_all split=date_fold_1 seed=94000 success=False nfev=2 cost=1.965e+04 pe=400.062 pm=533.972
+[start] mode=E_half_weight split=date_fold_1 seed=94000 n_train=768 n_test=428
+[validation 8/12] mode=equal_all split=date_fold_2 seed=94001 success=False nfev=2 cost=4.619e+04 pe=969.884 pm=446.660
+[start] mode=E_half_weight split=date_fold_2 seed=94001 n_train=428 n_test=768
+[validation 9/12] mode=E_half_weight split=date_fold_1 seed=94000 success=False nfev=2 cost=8770 pe=597.548 pm=411.037
+[validation 10/12] mode=E_half_weight split=date_fold_2 seed=94001 success=False nfev=2 cost=1.841e+04 pe=666.760 pm=515.130
+[validation 11/12] mode=equal_all split=multistart_no_prior seed=93000 success=False nfev=2 cost=6.027e+04 pe=495.978 pm=514.979
+[validation 12/12] mode=E_half_weight split=multistart_no_prior seed=93000 success=False nfev=2 cost=2.766e+04 pe=466.122 pm=518.891
+{"modes": 4, "starts_per_mode": 1, "folds": 2, "tasks": 12, "max_nfev": 2, "workers": 4, "seed_policy": "93000+start; 94000+fold", "splits": "contiguous date blocks, all same-date observations held together", "period_prior": "disabled for all validation fits"}
+          mode                split  n  success  mars_period_median  mars_period_min  mars_period_max   cost_median  mars_ra_test_rms_median  mars_dec_test_rms_median  star_test_rms_median
+ E_half_weight          date_fold_1  1    False          411.037340       411.037340       411.037340   8770.210314               138.644753                 29.836636            104.808501
+ E_half_weight          date_fold_2  1    False          515.130095       515.130095       515.130095  18410.169169               102.246276                 45.059282             14.424512
+ E_half_weight  multistart_no_prior  1    False          518.890869       518.890869       518.890869  27658.105379                      NaN                       NaN                   NaN
+     equal_all          date_fold_1  1    False          533.971562       533.971562       533.971562  19650.581966                92.927463                 28.000947             61.609848
+     equal_all          date_fold_2  1    False          446.660378       446.660378       446.660378  46191.848612               111.069996                 25.075609             27.922751
+     equal_all  multistart_no_prior  1    False          514.978627       514.978627       514.978627  60271.098095                      NaN                       NaN                   NaN
+  weighted_all          date_fold_1  1    False          409.377631       409.377631       409.377631   7863.943820               138.289361                 33.725567            107.130355
+  weighted_all          date_fold_2  1    False          514.479570       514.479570       514.479570  18635.429784               103.160090                 46.703835             16.972714
+  weighted_all  multistart_no_prior  1    False          518.727620       518.727620       518.727620  28263.933746                      NaN                       NaN                   NaN
+  weighted_noE          date_fold_1  1    False          432.608855       432.608855       432.608855  10165.652672                26.686335                 31.052688             22.484637
+  weighted_noE          date_fold_2  1    False          514.831551       514.831551       514.831551  16533.771961                93.734733                 44.359069             21.351653
+  weighted_noE  multistart_no_prior  1    False          520.454846       520.454846       520.454846  24582.355541                      NaN                       NaN                   NaN

@@ -1,0 +1,124 @@
+{
+  "inputs": {
+    "de440.bsp": "a4ce9bf9b3282becc9f4b2ac3cebe03a2ae7599981aabd7265fd8482fff7c4b5",
+    "mars.xls": "0e1c95d3e61514a5d4120a56988801b13c31be32cb69ec51603b23fab6b2e845"
+  },
+  "seed": 1601,
+  "raw_rows": 923,
+  "unique_days": 225,
+  "kepler_residual_rad": 8.881784197001252e-16,
+  "files": {
+    "D0_scales": {
+      "rows": 6,
+      "sha256": "e45a4c589658541b4aad7118fa88dddad2784054af7b0a978caf8f6b24056577"
+    },
+    "D0_Mercury": {
+      "rows": 9497,
+      "sha256": "7a2dbddd8614a4b97426458e9a345cfb8af90524cdd52b5d1bac0a97e6940004"
+    },
+    "D0_Venus": {
+      "rows": 9497,
+      "sha256": "8e376b71ea911d3cba95183f7dcf12b979df88624e309f2237078849926043ee"
+    },
+    "D0_Earth": {
+      "rows": 9497,
+      "sha256": "2a2e21381d0ef57ea8c5db67eb85b2e61d16071c34b54ea51f3f5897681c9aa8"
+    },
+    "D0_Mars": {
+      "rows": 9497,
+      "sha256": "998480a991df328ccec072650d3155824b076dad282b601310e1ebb57e1e5d75"
+    },
+    "D0_Jupiter": {
+      "rows": 9497,
+      "sha256": "6bcab895c4e2ddcc77013144e08a9f329c58058858bbbcb60d6917b53e1d0368"
+    },
+    "D0_Saturn": {
+      "rows": 9497,
+      "sha256": "9b1181aa19385af45758f74bc5c24cc2ade61331fcfd0ce552e41b648b811c47"
+    },
+    "D2_Sun": {
+      "rows": 9497,
+      "sha256": "e2af87cd70d12851d0e7c72cb8bafd233e077b7522312af739ce6855b8d9bdd4"
+    },
+    "D1_Mercury": {
+      "rows": 9497,
+      "sha256": "767fea6b03a1817eace6e13005c3c40bacd851bb5c09b17e374de488696c387a"
+    },
+    "D2_Mercury": {
+      "rows": 9497,
+      "sha256": "e1563925bd52e67400ec568346c5f30d858c9cd6364ca25fe57cf70c5845a2f2"
+    },
+    "D1_Venus": {
+      "rows": 9497,
+      "sha256": "3f74ea1696c4e8449045cca02717006b831a83f1f3c55fd27e491db502b66f46"
+    },
+    "D2_Venus": {
+      "rows": 9497,
+      "sha256": "9117560b03fcb1fea546ec8bbc04029bc537edf4cfb5886b53f5599e633187fc"
+    },
+    "D1_Earth": {
+      "rows": 9497,
+      "sha256": "f6a5c9fcd63130a6d481a3eb5ced9c87e4e9fb6528020a90812ffd92fcce8466"
+    },
+    "D1_Mars": {
+      "rows": 9497,
+      "sha256": "2fb6c15ed097370f6e794b5c3cdca5c20cbc6b8e444f6b502efc0d01d5e4db86"
+    },
+    "D2_Mars": {
+      "rows": 9497,
+      "sha256": "7e16163dc4f580ec73d965cb4da19956b59760e5825c85c4782e8a503a248427"
+    },
+    "D1_Jupiter": {
+      "rows": 9497,
+      "sha256": "0ab055067057055b27ab99585dce78520ba22bc29676ba3afae8b0e90de21d35"
+    },
+    "D2_Jupiter": {
+      "rows": 9497,
+      "sha256": "850a521bc9a4f9e2379d64be0bbd26321df63576f4cfe9dae777f846e938362a"
+    },
+    "D1_Saturn": {
+      "rows": 9497,
+      "sha256": "d44c27883ab8e9ce978a582702067707e93c36dbc85ee6150766cd59372c2653"
+    },
+    "D2_Saturn": {
+      "rows": 9497,
+      "sha256": "9d8c4eb0b8b8479de2f2a5cee991d0e69df9a238fb3932dbead4ea755169af78"
+    },
+    "D3_0arcmin": {
+      "rows": 225,
+      "sha256": "318bfd8c865370c20fc91c8ec3db768084906a864bb1bd5de1b3d37e46b39b07"
+    },
+    "D3_0.5arcmin": {
+      "rows": 225,
+      "sha256": "7f353bfe1233540b22f26045778d5a950f4dafea7f5a7ba215fa9b545f302410"
+    },
+    "D3_1arcmin": {
+      "rows": 225,
+      "sha256": "f46f6133e884a9f6609bfc46f4a9530d1cf0f9497bae677cbd7c3130c68b9106"
+    },
+    "D3_2arcmin": {
+      "rows": 225,
+      "sha256": "13feb88cc16e8a862180c4ccfea065b2ce6ba2830af93165b742be8a59d5d8d5"
+    },
+    "D3_4arcmin": {
+      "rows": 225,
+      "sha256": "3aa3c59cacaeb5bfb302b9527d01cbae8e75bd41f43af26ded47e6f43aa84a43"
+    },
+    "D3_8arcmin": {
+      "rows": 225,
+      "sha256": "875c43d16f27455ec7a3acf0d1721d468022e15745fd1e6f016c07a4eb6bb48e"
+    },
+    "D3_15arcmin": {
+      "rows": 225,
+      "sha256": "bf85aa3fa684c050ad9083507f4f9ab9af9a105def3ba4cb16a917cc9d351e73"
+    },
+    "D3_30arcmin": {
+      "rows": 225,
+      "sha256": "eff453d9a8ddb62305dcfd6dd7c98441cee82f3a37c238188b143325f9a898ba"
+    },
+    "D3_60arcmin": {
+      "rows": 225,
+      "sha256": "9dec6b7b80510e8980d1f609cfad0d477a0cbf72aeb5465324870f25ae4a8316"
+    }
+  }
+}

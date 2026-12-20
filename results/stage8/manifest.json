@@ -1,0 +1,16 @@
+{
+  "date_count": 222,
+  "long_rows": 1196,
+  "quality_counts": {
+    "A": 26,
+    "B": 38,
+    "C": 75,
+    "D": 74,
+    "E": 9
+  },
+  "periods": [
+    180,
+    1200
+  ],
+  "date_split": 0.8
+}
