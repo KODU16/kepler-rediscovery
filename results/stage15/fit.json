@@ -8,6 +8,7 @@
       "focus_au": 0.04003766757402624,
       "radial_rmse_au": 0.011268198087855605
     },
+    "geometry_note": "同一条火星轨迹采用两种曲线拟合。符号回归选出的稀疏方程（stats.shape）给出焦点偏差 0.0400（stats.geometry.focus_au）。论文用一般二次曲线比较各阶段，所得偏差为 0.0806（compare.csv 的 stage15 行，focus_scaled），占该曲线半长轴的 5.25%。两处均以地球参考轨道半径为单位。",
     "axes": [
       [
         0.8336324726363238,

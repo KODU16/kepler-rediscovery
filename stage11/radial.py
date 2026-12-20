@@ -54,6 +54,25 @@ def projection_loss(A,P,report=False):
         save(sun.assign(estimated=10+scale*factor,relative_distance=1/factor),'projections')
     return (scale*x-y)[sel]
 
+def annotate_geometry(folder, comparison):
+    # 两种曲线用同一条轨迹。直接读取本次结果，避免重跑时沿用旧数值。
+    path=folder/'fit.json'
+    model=json.loads(path.read_text(encoding='utf-8'))
+    stats=model['stats']
+    if 'focus_au' not in stats['geometry'] or 'focus_au' not in comparison:
+        return
+    note=(f"同一条火星轨迹采用两种曲线拟合。符号回归选出的稀疏方程（stats.shape）给出焦点偏差 "
+          f"{stats['geometry']['focus_au']:.4f}（stats.geometry.focus_au）。论文用一般二次曲线比较各阶段，"
+          f"所得偏差为 {comparison['focus_au']:.4f}（compare.csv 的 stage15 行，focus_scaled），"
+          f"占该曲线半长轴的 {comparison['focus_au']/comparison['a']:.2%}。两处均以地球参考轨道半径为单位。")
+    stats.pop('geometry_note',None)
+    model['stats']={}
+    for key,value in stats.items():
+        model['stats'][key]=value
+        if key=='geometry':
+            model['stats']['geometry_note']=note
+    path.write_text(json.dumps(model,indent=2,ensure_ascii=False),encoding='utf-8')
+
 def diagnose():
     rows=[]
     opp=t.csv('oppositions')
@@ -61,7 +80,7 @@ def diagnose():
     for folder in [prior,t.out]:
         a,err=check(folder)
         opp[folder.name]=err
-        model=json.loads((folder/'fit.json').read_text())
+        model=json.loads((folder/'fit.json').read_text(encoding='utf-8'))
         C=model['coeff'];P=model['periods']
         d=np.array([day(v.date)+sex(v.hour)/24])
         E=basis(d,P['Earth'],2)@C['Earth']
@@ -73,11 +92,12 @@ def diagnose():
     save(opp,'oppositions')
     stats=pd.DataFrame(rows).rename(columns={'focus_au':'focus_scaled','radial_rmse_au':'radial_scaled'})
     save(stats,'compare')
+    annotate_geometry(t.out,rows[-1])
     print(stats.to_string(index=False))
 
 if __name__=='__main__':
     w.solar_size_loss=projection_loss
     t.reconstruct_once(observations())
-    result=json.loads((t.out/'fit.json').read_text())
+    result=json.loads((t.out/'fit.json').read_text(encoding='utf-8'))
     projection_loss(result['coeff']['Earth'],result['periods']['Earth'],True)
     diagnose()

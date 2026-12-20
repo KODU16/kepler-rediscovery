@@ -2,7 +2,8 @@
 from targeted import *
 from compact import fit
 def check(folder):
-    result=json.loads((folder/'fit.json').read_text())
+    # Read the UTF-8 note alongside the archived coefficients.
+    result=json.loads((folder/'fit.json').read_text(encoding='utf-8'))
     earth,mars=[np.asarray(result['coeff'][k]) for k in ('Earth','Mars')]
     if 'periods' in result:pe,pm=[result['periods'][k] for k in ('Earth','Mars')]
     else:pe,pm=pd.read_csv(folder/'periods.csv').set_index('body').fit_days[['Earth','Mars']]

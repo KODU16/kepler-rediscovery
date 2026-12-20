@@ -7,7 +7,8 @@ sys.path.extend(str(root/k) for k in ['stage5','stage7','stage34'])
 from reconstruct import basis
 from compact import fit,reduce_terms
 out=root/'results/stage15'
-model=json.loads((out/'fit.json').read_text())
+# The geometry note in the saved model is UTF-8.
+model=json.loads((out/'fit.json').read_text(encoding='utf-8'))
 names=sorted(model['periods'],key=model['periods'].get)
 P=np.array([model['periods'][n] for n in names])
 def diameter(n):
