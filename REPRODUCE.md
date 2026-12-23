@@ -1,5 +1,41 @@
 # 复核历史几何试验
 
+## 最新版
+
+使用仓库内已保存的候选参数，从根目录运行以下命令即可检查观测重放、六星周期反馈及三条规律。程序会重新生成对应结果表，建议在副本中运行。
+
+```bash
+python -m pip install -r requirements.txt
+python strict/final_verify.py
+python strict/final_laws.py
+```
+
+如需重算，先运行下面各步。运行时间会随机器变化。全部数据均在仓库中，计算无须联网。
+
+```bash
+python strict/run.py
+python strict/check.py
+python strict/explore.py
+python strict/review.py
+python strict/crossings.py
+python strict/arc_holdout.py
+python strict/ancient.py
+python strict/six.py
+python strict/six_check.py
+python strict/staged.py
+python strict/final_fit.py
+python strict/final_verify.py
+python strict/final_laws.py
+```
+
+staged.py 固定初步轨迹试周期，再锁定周期重建几何。final_fit.py 联合试算周期与轨迹，按六星合计 615 个留出量的平均绝对角差选择可调周期方案。其余 8 个太阳投影宽度始终用于校准。第谷和纽伦堡资料共 623 个直接观测量。古代 393 个相遇事件使用候选日期窗口，未读取旧表的精确儒略日列。每条事件保留窗口内最小偏离，只用于训练。程序将解释力与预测误差分别报告。
+
+strict/exploration/final_model.json 保存选中模型。config 依次为事件权重、是否调整周期、是否扩展所有地外行星的小圆、是否仅使用涉及火星的事件。坐标参数按 fields 排列，角度单位为度，周期单位为日。final_tracks.csv 每星 720 个点，x、y 为轨道平面坐标，大写 X、Y、Z 为黄道系坐标。fold 为 −1 表示全样本。laws_relations.csv 中 m、n 表示 Tⁿ 与 aᵐ 的候选关系。
+
+排版另需 python-docx、仓库中的初版 Word 模板和中文字体。运行 python strict/story.py 生成新版文章，python strict/final_paper.py 生成技术报告，使用 Word 导出 PDF。各版本文稿中有依据当次实验撰写的固定叙述，改动输入后需重新核对文字。
+
+## 初版
+
 在仓库根目录运行 README 的两个 Python 命令。使用 Python 3.13 和 NumPy 2.4.6，CPU 即可。仅制版另需 python-docx、Windows 中文字体和 Word。输出写入 strict/output，运行前可用 sha256sum -c SHA256SUMS 核对发布文件。
 
 ## 计算规则

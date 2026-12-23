@@ -1,5 +1,13 @@
 # 历史知识与观测出处
 
+## 六星联合重建
+
+新版沿用下表历史资料。新增水星坐标见 strict/mercury_extra.csv 和 strict/mercury_review.csv。纽伦堡三次记录取自[哥白尼第五卷第 30 章](https://de.wikisource.org/wiki/Nicolaus_Coppernicus_aus_Thorn_über_die_Kreisbewegungen_der_Weltkörper/Fünftes_Buch_Teil_B)。东亚相遇事件来自 data/world/song.csv 和 east.csv 的原文、年、月与天体字段，干支由原文提取。历日锚点为儒略历 1582 年 10 月 5 日甲戌。巴比伦日记 X102620 o 12 和 X301342 o 3 的纪年、月份与夜次见 strict/ancient.py，最终采用的方向约束和日期范围见 strict/six.py。其余巴比伦候选未纳入。具体记录及误差见 strict/exploration/final_events.csv。
+
+新版文章重写参考 [starx237 的自然语言写作规则](https://github.com/starx237/readable-ai-writing)。
+
+## 初版
+
 [论文第 5 页](reports/kepler-study.pdf)列出引用信息。数据表可能含现代语言转录、历史研究者的校注或额外列。程序实际读取字段以 [records.py](strict/records.py)、[run.py](strict/run.py) 和 [check.py](strict/check.py) 为准。
 
 | 来源 | 用途 |
