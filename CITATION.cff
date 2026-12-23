@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Please cite this research repository, the commit used, and the original historical sources."
-title: "从第谷的观测到开普勒定律：历史天文学知识如何影响无预训练符号回归的发现能力"
+title: "从第谷的观测到开普勒定律：以 1600 年为知识截止点的六行星几何重建"
 authors:
   - name: "KODU16"
 repository-code: "https://github.com/KODU16/kepler-rediscovery"
-version: "1.0.0"
+version: "2.0.0"
 type: software

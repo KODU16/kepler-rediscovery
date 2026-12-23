@@ -1,5 +1,0 @@
-{"sigmas":[0,0.5,1,1.5,2,2.5,3,3.5,4,5,6,8,12,15,30,60],
-"seeds":100,"start":71000,"control_sigmas":[2,4],
-"controls":["old225","short106","known","low2","shared","bias","block","weather","degree2"],
-"degree":3,"batch":512,"penalty":1e-6,"gap_days":1000,"focus_tol":0.01,"area_tol":0.01,"angle_tol":8,
-"grid":[180,1200,4096],"obliquity":23.5}

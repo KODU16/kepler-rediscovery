@@ -1,12 +1,1 @@
 numpy==2.4.6
-scipy==1.18.1
-pandas==3.0.3
-deap==1.4.4
-xlrd==2.0.2
-jplephem==2.24
-lunar_python==1.5.0
-pyerfa
-PyMuPDF
-matplotlib
-Pillow
-python-docx

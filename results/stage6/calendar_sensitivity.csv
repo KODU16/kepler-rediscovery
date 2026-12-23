@@ -1,5 +1,0 @@
-﻿row,volume,page,pdf_page,original_date,date_label,gregorian_if_julian,original_dec,dec_candidate,clock_candidate,kind,note,review,diagnostic,old_style_arcmin,new_style_arcmin
-926,13,224,,1600-03-02,1600-03-02,1600-03-12,24.133333333333333,24.133333333333333,22.0,reduction_or_correction,,calendar_site_review,0,20.258969796374373,1.765129982337399
-927,13,224,,1600-03-09,1600-03-09,1600-03-19,23.983333333333334,23.983333333333334,21.5,reduction_or_correction,,calendar_site_review,0,33.053735946575244,3.987638359518826
-928,13,224,,1600-03-15,1600-03-15,1600-03-25,23.694444444444446,23.694444444444446,,reduction_or_correction,,calendar_site_review|daypart_review,0,39.49022411714104,2.3838202027714317
-929,13,224,,1600-03-16,1600-03-16,1600-03-26,23.625,23.625,,reduction_or_correction,,calendar_site_review|daypart_review,0,39.694864954980105,1.3315178775393122

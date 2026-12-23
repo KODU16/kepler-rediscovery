@@ -1,1 +1,0 @@
-{"known":687.0,"harmonics":4,"cut":6600,"sparse_cut":180,"gap_days":1000,"sigmas":[0,0.5,1,2,4,8,15,30,60],"seeds":[1601,1602,1603,1604,1605,1606,1607,1608,1609,1610],"degree":3,"max_terms":4,"batch":512,"penalty":1e-6,"focus_tol":0.01,"area_tol":0.01,"angle_tol":8}
